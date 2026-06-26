@@ -1,0 +1,73 @@
+[window]
+w = 759
+h = 450
+toolbar = True
+statusbar = True
+thumbpane = True
+
+[prefs]
+simple-bgcolor = True
+bgcolor-red = 1092
+bgcolor-green = 27306
+bgcolor-blue = 19270
+open_all = True
+hidden = False
+use_last_dir = True
+last_dir = /home/shewa/Downloads
+fixed_dir = /home/shewa
+open_mode = 0
+last_mode = 2
+listwrap_mode = 0
+slideshow_delay = 1
+slideshow_random = False
+zoomquality = 3
+quality_save = 90
+disable_screensaver = False
+slideshow_in_fullscreen = False
+confirm_delete = True
+preloading_images = True
+savemode = 2
+start_in_fullscreen = False
+thumbsize = 128
+screenshot_delay = 2
+
+[actions]
+num_actions = 4
+names[0] = Open in GIMP
+commands[0] = gimp %F &
+shortcuts[0] = <Control>e
+batch[0] = False
+names[1] = Create Thumbnail
+commands[1] = convert %F -thumbnail 150x150 %Pt_%N.jpg
+shortcuts[1] = <Alt>t
+batch[1] = False
+names[2] = Create Thumbnails
+commands[2] = convert %F -thumbnail 150x150 %Pt_%N.jpg
+shortcuts[2] = <Control><Alt>t
+batch[2] = True
+names[3] = Move to Favorites
+commands[3] = mkdir -p ~/mirage-favs; mv %F ~/mirage-favs; [NEXT]
+shortcuts[3] = <Control><Alt>f
+batch[3] = False
+
+[recent]
+num_recent = 9
+num[0] = 69
+urls[0,0] = /home/shewa/Pictures/Screenshots/Shots/2026-06-24-232212_hyprshot.png
+num[1] = 38
+urls[1,0] = /home/shewa/Pictures/Teee/fitcheck.png
+num[2] = 35
+urls[2,0] = /home/shewa/Pictures/Teee/love.jpeg
+num[3] = 50
+urls[3,0] = /home/shewa/Pictures/Teee/20260622_175126.jpg.jpeg
+num[4] = 40
+urls[4,0] = /home/shewa/Pictures/Teee/collaageee.png
+num[5] = 36
+urls[5,0] = /home/shewa/Pictures/Teee/tradzz.png
+num[6] = 66
+urls[6,0] = /home/shewa/Downloads/WhatsApp Image 2026-06-22 at 7.03.40 PM.jpeg
+num[7] = 31
+urls[7,0] = /home/shewa/Pictures/dpwerk.jpg
+num[8] = 52
+urls[8,0] = /home/shewa/Pictures/picture_2026-06-12_23-15-26.jpg
+
